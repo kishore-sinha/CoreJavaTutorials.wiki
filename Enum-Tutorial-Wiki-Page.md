@@ -31,6 +31,6 @@ public static final Direction WEST = new Direction();<br>
 
 Valid Enum Declaration | Enum Declaration Type | Allowed Modifiers
 ---------------------- | --------------------- | -----------------
- | Enum declared OutSide | public, default, strictfp
- | Enum declared Inside  | public, default, strictfp, private, protected, static
+enum y{}<br>class x{} | Enum declared OutSide | public, default, strictfp
+class x{enum y{}} | Enum declared Inside  | public, default, strictfp, private, protected, static
 
