@@ -1,4 +1,4 @@
-Welcome to the CoreJavaTutorials wiki!
+Welcome to the RegularExpressionTutorial wiki!
 
 
 # RegularExpressionTutorial
