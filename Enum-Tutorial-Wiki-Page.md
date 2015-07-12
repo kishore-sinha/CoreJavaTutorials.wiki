@@ -36,12 +36,15 @@ Valid Enum Declaration | Enum Declaration Type | Allowed Modifiers
 enum y{<br>}<br>class x{<br>} | Enum declared OutSide | public, default, strictfp
 class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, private, protected, static
 
+* Explanation about `java.lang.Enum`
++ Its Base class for all Enums.
+
 ## Use of Enum in Switch-Case
 * Due to `AutoBoxing` & `AutoUnBoxing` concept, Wrapper class object plus Enum is allowed to Switch-Case. <br>
 Below is the tabular comparison for valid input for Switch-Case between different Java Version.
 
-Java 1.4 Version | Java 1.5 Version | Java 1.7 Version
------------ | -------------------- | ----------------
+Java 1.4 | Java 1.5 | Java 1.7
+-------- | -------- | --------
 byte | Byte | Byte
 short | Short | Short
 char | Character | Character 
@@ -51,7 +54,9 @@ int | Integer | Integer
 
 * If Enum is passed as input argument to Switch-Case, then every case level should be valid Enum constant, otherwise compiler with throw exception `unqualified enumeration constant name required`.
 
-## Enum Inheritance
+## Inheritance with Enum
 * Since Enum is direct child class of `java.lang.Enum`, so any Enum cannot extend any other Enum.
 * Since Enum is implicitly declared as `final`, so cannot create child Enum for any Enum.
 * Hence, Inheritance not supported in Enum, we cannot use `extends` keyword for Enum.
+
+* Enum can implement any number of Interface.
