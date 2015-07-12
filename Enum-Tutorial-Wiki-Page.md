@@ -5,6 +5,7 @@ Welcome to the EnumTutorial wiki!
 * Enum introduced in Java 1.5 version.
 * Main purpose of Enum to define our own data types, which is also known as Enumerated DataTypes.
 * Enum is more powerful than other language as it support constant, instance variable, constructor & methods.
+* Enum constant is separated by `comma(,)` and at the last constant `semicolon(;)` is optional.
 
 ## Internal Implementation of Enum
 * Enum is implemented using class concept.
