@@ -44,5 +44,5 @@ byte | Byte | Byte
 short | Short | Short
 char | Character | Character 
 int | Integer | Integer 
- | Enum | 
- | Enum | String
+ | Enum | Enum
+ | | String
