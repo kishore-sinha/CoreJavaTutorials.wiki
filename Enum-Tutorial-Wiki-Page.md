@@ -11,8 +11,6 @@ Welcome to the EnumTutorial wiki!
 * Enum is implemented using class concept.
 * Every constant in Enum will be `public static final`.
 * Every enum constant represent object of type Enum.
-* Enum internally override `toString()` method to print Enum constant.
-* Enum can be declared inside or outside class but not declare inside method, compiler will throw exception `enum type must not be local`.
 
 >
 enum Direction { <br> NORTH, SOUTH, EAST, WEST;<br>} <br>
@@ -24,10 +22,15 @@ public static final Direction EAST = new Direction();<br>
 public static final Direction WEST = new Direction();<br>
 }<br>
 
+## Enum Declaration & Usage
+* Enum constant is accessed using class name, as it is already declared as static.
+* Enum internally override `toString()` method to print name of the constant.
+* Enum can be declared inside or outside class but not declare inside method, compiler will throw exception `enum type must not be local`.
+
 * Applicable Modifiers on Enum
 
-Enum Declaration Type | Allowed Modifiers
---------------------- | -----------------
-Enum declared OutSide | public, default, strictfp
-Enum declared Inside  | public, default, strictfp, private, protected, static
+Valid Enum Declaration | Enum Declaration Type | Allowed Modifiers
+| --------------------- | -----------------
+| Enum declared OutSide | public, default, strictfp
+| Enum declared Inside  | public, default, strictfp, private, protected, static
 
