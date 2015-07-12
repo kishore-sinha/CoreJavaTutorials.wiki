@@ -24,7 +24,7 @@ public static final Direction WEST = new Direction();<br>
 
 ## Enum Declaration & Usage
 * Enum constant is accessed using class name, as it is already declared as static.
-* Enum internally override `toString()` method to print name of the constant.
+* Internally Enum implements `toString()` method to return name of the constant directly.
 * Enum can be declared inside or outside class but not declare inside method, compiler will throw exception `enum type must not be local`.
 
 * Applicable Modifiers on Enum
@@ -32,4 +32,6 @@ public static final Direction WEST = new Direction();<br>
 Valid Enum Declaration | Enum Declaration Type | Allowed Modifiers
 ---------------------- | --------------------- | -----------------
 enum y{<br>}<br>class x{<br>} | Enum declared OutSide | public, default, strictfp
-class x{<br>enum y{<br>}<br>} | Enum declared Inside  | public, default, strictfp, private, protected, static
+class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, private, protected, static
+
+
