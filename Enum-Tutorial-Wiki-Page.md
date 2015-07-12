@@ -30,7 +30,7 @@ public static final Direction WEST = new Direction();<br>
 * Applicable Modifiers on Enum
 
 Valid Enum Declaration | Enum Declaration Type | Allowed Modifiers
-| --------------------- | -----------------
-| Enum declared OutSide | public, default, strictfp
-| Enum declared Inside  | public, default, strictfp, private, protected, static
+---------------------- | --------------------- | -----------------
+ | Enum declared OutSide | public, default, strictfp
+ | Enum declared Inside  | public, default, strictfp, private, protected, static
 
