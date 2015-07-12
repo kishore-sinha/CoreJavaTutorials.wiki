@@ -12,7 +12,7 @@ Welcome to the EnumTutorial wiki!
 * Every enum constant represent object of type Enum.
 
 >
-enum Direction { <br> NORTH, SOUTH, EAST, WEST;<br>} <br>
+enum Direction { <br> --- NORTH, SOUTH, EAST, WEST;<br>} <br>
 This will be internally converted as following :
 class Direction {<br>
 public static final Direction NORTH = new Direction();<br>
