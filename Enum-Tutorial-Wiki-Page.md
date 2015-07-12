@@ -11,8 +11,7 @@ Welcome to the EnumTutorial wiki!
 * Every constant in Enum will be `public static final`.
 * Every enum constant represent object of type Enum.
 
-enum Direction { NORTH, SOUTH, EAST, WEST;} 
-
+enum Direction { NORTH, SOUTH, EAST, WEST;} |  
 This will be internally converted into
 class Direction {
 public static final Direction NORTH = new Direction();
