@@ -12,11 +12,11 @@ Welcome to the EnumTutorial wiki!
 * Every enum constant represent object of type Enum.
 
 >
-enum Direction <br>{ <br>NORTH, SOUTH, EAST, WEST;<br>} |  
-This will be internally converted into
-class Direction {
-public static final Direction NORTH = new Direction();
-public static final Direction SOUTH = new Direction();
-public static final Direction EAST = new Direction();
-public static final Direction WEST = new Direction();
-}
+enum Direction { <br> NORTH, SOUTH, EAST, WEST;<br>} <br>
+This will be internally converted as following :
+class Direction {<br>
+public static final Direction NORTH = new Direction();<br>
+public static final Direction SOUTH = new Direction();<br>
+public static final Direction EAST = new Direction();<br>
+public static final Direction WEST = new Direction();<br>
+}<br>
