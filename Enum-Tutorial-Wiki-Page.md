@@ -2,7 +2,7 @@ Welcome to the EnumTutorial wiki!
 
 # Enum Tutorial
 * Enum is used to represent group of named constants under single name.
-* Enum introduced in Java 1.5 version.
+* Enum introduced in `Java 1.5` version.
 * Main purpose of Enum to define our own data types, which is also known as Enumerated DataTypes.
 * Enum is more powerful than other language as it support constant, instance variable, constructor & methods.
 * Enum constant is separated by `comma(,)` and at the last constant `semicolon(;)` is optional.
@@ -34,3 +34,14 @@ Valid Enum Declaration | Enum Declaration Type | Allowed Modifiers
 enum y{<br>}<br>class x{<br>} | Enum declared OutSide | public, default, strictfp
 class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, private, protected, static
 
+#### Use of Enum in Switch-Case
+* Due to Autoboxing & Autounboxing concept, Wrapper class object plus Enum is allowed to Switch-Case. <br>
+Below is the tabular comparison
+
+1.4 Version | 1.5 Version
+----------- | -----------
+byte | Byte
+short | Short
+char | Character
+int | Integer
+ | Enum
