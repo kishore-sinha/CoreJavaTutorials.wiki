@@ -1,8 +1,10 @@
 Welcome to the EnumTutorial wiki!
 
 # Enum Tutorial
-* Enum is used to represent group of named constants under single name.
 * Enum introduced in `Java 1.5` version.
+* Enum is used to represent group of named constants under single name.
+* Enum is final implicitly.
+* Every Enum is direct child class of `java.lang.Enum` class.
 * Main purpose of Enum to define our own data types, which is also known as Enumerated DataTypes.
 * Enum is more powerful than other language as it support constant, instance variable, constructor & methods.
 * Enum constant is separated by `comma(,)` and at the last constant `semicolon(;)` is optional.
@@ -49,3 +51,7 @@ int | Integer | Integer
 
 * If Enum is passed as input argument to Switch-Case, then every case level should be valid Enum constant, otherwise compiler with throw exception `unqualified enumeration constant name required`.
 
+## Enum Inheritance
+* Since Enum is direct child class of `java.lang.Enum`, so any Enum cannot extend any other Enum.
+* Since Enum is implicitly declared as `final`, so cannot create child Enum for any Enum.
+* Hence, Inheritance not supported in Enum, we cannot use `extends` keyword for Enum.
