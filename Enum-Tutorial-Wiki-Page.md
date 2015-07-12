@@ -10,9 +10,10 @@ Welcome to the EnumTutorial wiki!
 * Enum is implemented using class concept.
 * Every constant in Enum will be `public static final`.
 * Every enum constant represent object of type Enum.
+* Enum internally override `toString()` method to print Enum constant.
 
 >
-enum Direction { <br>. . . NORTH, SOUTH, EAST, WEST;<br>} <br>
+enum Direction { <br> NORTH, SOUTH, EAST, WEST;<br>} <br>
 This will be internally converted as following :
 class Direction {<br>
 public static final Direction NORTH = new Direction();<br>
@@ -20,3 +21,5 @@ public static final Direction SOUTH = new Direction();<br>
 public static final Direction EAST = new Direction();<br>
 public static final Direction WEST = new Direction();<br>
 }<br>
+
+
