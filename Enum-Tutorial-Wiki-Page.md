@@ -34,8 +34,8 @@ Valid Enum Declaration | Enum Declaration Type | Allowed Modifiers
 enum y{<br>}<br>class x{<br>} | Enum declared OutSide | public, default, strictfp
 class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, private, protected, static
 
-#### Use of Enum in Switch-Case
-* Due to Autoboxing & Autounboxing concept, Wrapper class object plus Enum is allowed to Switch-Case. <br>
+## Use of Enum in Switch-Case
+* Due to `AutoBoxing` & `AutoUnBoxing` concept, Wrapper class object plus Enum is allowed to Switch-Case. <br>
 Below is the tabular comparison for valid input for Switch-Case between different Java Version.
 
 Java 1.4 Version | Java 1.5 Version | Java 1.7 Version
