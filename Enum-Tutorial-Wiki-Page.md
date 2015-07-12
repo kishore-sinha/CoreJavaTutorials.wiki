@@ -38,10 +38,11 @@ class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, p
 * Due to Autoboxing & Autounboxing concept, Wrapper class object plus Enum is allowed to Switch-Case. <br>
 Below is the tabular comparison
 
-1.4 Version | 1.5 Version
------------ | -----------
-byte | Byte
-short | Short
-char | Character
-int | Integer
- | Enum
+Java 1.4 Version | Java 1.5 Version | Java 1.7 Version
+----------- | -------------------- | ----------------
+byte | Byte | Byte
+short | Short | Short
+char | Character | Character 
+int | Integer | Integer 
+ | Enum | 
+ | Enum | String
