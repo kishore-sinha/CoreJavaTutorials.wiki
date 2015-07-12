@@ -36,7 +36,7 @@ class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, p
 
 #### Use of Enum in Switch-Case
 * Due to Autoboxing & Autounboxing concept, Wrapper class object plus Enum is allowed to Switch-Case. <br>
-Below is the tabular comparison
+Below is the tabular comparison for valid input for Switch-Case between different Java Version.
 
 Java 1.4 Version | Java 1.5 Version | Java 1.7 Version
 ----------- | -------------------- | ----------------
@@ -46,3 +46,6 @@ char | Character | Character
 int | Integer | Integer 
  | Enum | Enum
  | | String
+
+* If Enum is passed as input argument to Switch-Case, then every case level should be valid Enum constant, otherwise compiler with throw exception `unqualified enumeration constant name required`.
+
