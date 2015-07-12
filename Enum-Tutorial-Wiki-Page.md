@@ -14,7 +14,7 @@ Welcome to the EnumTutorial wiki!
 
 >
 enum Direction { <br> NORTH, SOUTH, EAST, WEST;<br>} <br>
-This will be internally converted as following :
+This will be internally converted as following :<br>
 class Direction {<br>
 public static final Direction NORTH = new Direction();<br>
 public static final Direction SOUTH = new Direction();<br>
@@ -33,5 +33,4 @@ Valid Enum Declaration | Enum Declaration Type | Allowed Modifiers
 ---------------------- | --------------------- | -----------------
 enum y{<br>}<br>class x{<br>} | Enum declared OutSide | public, default, strictfp
 class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, private, protected, static
-
 
