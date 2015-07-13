@@ -25,7 +25,7 @@ public static final Direction WEST = new Direction();<br>
 }<br>
 
 ## Enum Declaration & Usage
-* Enum constant is accessed using class name, as it is already declared as static.
+ ..* Enum constant is accessed using class name, as it is already declared as static.
 * Internally Enum implements `toString()` method to return name of the constant directly.
 * Enum can be declared inside or outside class but not declare inside method, compiler will throw exception `enum type must not be local`.
 
@@ -37,7 +37,10 @@ enum y{<br>}<br>class x{<br>} | Enum declared OutSide | public, default, strictf
 class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, private, protected, static
 
 * Explanation about `java.lang.Enum`
-** 1.  Its Base class for all Enums.
+* Its Base class for all Java Enums.
+* Its an `abstract` class.
+* Its direct child class of `java.lang.Object`.
+* It implements `Serializable & Comparable` interface.
 
 ## Use of Enum in Switch-Case
 * Due to `AutoBoxing` & `AutoUnBoxing` concept, Wrapper class object plus Enum is allowed to Switch-Case. <br>
@@ -58,5 +61,6 @@ int | Integer | Integer
 * Since Enum is direct child class of `java.lang.Enum`, so any Enum cannot extend any other Enum.
 * Since Enum is implicitly declared as `final`, so cannot create child Enum for any Enum.
 * Hence, Inheritance not supported in Enum, we cannot use `extends` keyword for Enum.
+* Even at declaring Enum use of `extends java.lang.Enum` is not valid. Compiler will throw exception.
 
 * Enum can implement any number of Interface.
