@@ -77,4 +77,6 @@ int | Integer | Integer
 * The keyword **enum** implicitly provides the `values()` method. This method is `NOT` declared either in `java.lang.Enum` or `java.lang.Object`.
 
 #### ordinal()
-*
+* It gives the ordinal value of each constant of Enum. It exactly like array index.
+* The ordinal value start with 0.
+* This is defined in `java.lang.Enum` class.
