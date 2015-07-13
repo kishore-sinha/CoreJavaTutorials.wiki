@@ -14,18 +14,23 @@ Welcome to the EnumTutorial wiki!
 * Every constant in Enum will be `public static final`.
 * Every enum constant represent object of type Enum.
 
->
-enum Direction { <br> NORTH, SOUTH, EAST, WEST;<br>} <br>
-This will be internally converted as following :<br>
-class Direction {<br>
-public static final Direction NORTH = new Direction();<br>
-public static final Direction SOUTH = new Direction();<br>
-public static final Direction EAST = new Direction();<br>
-public static final Direction WEST = new Direction();<br>
-}<br>
+```
+enum Direction { 
+   NORTH, SOUTH, EAST, WEST;
+} 
+
+This will be internally converted as following :
+
+class Direction {
+   public static final Direction NORTH = new Direction();
+   public static final Direction SOUTH = new Direction();
+   public static final Direction EAST = new Direction();
+   public static final Direction WEST = new Direction();
+}
+```
 
 ## Enum Declaration & Usage
- ..* Enum constant is accessed using class name, as it is already declared as static.
+* Enum constant is accessed using class name, as it is already declared as static.
 * Internally Enum implements `toString()` method to return name of the constant directly.
 * Enum can be declared inside or outside class but not declare inside method, compiler will throw exception `enum type must not be local`.
 
@@ -37,7 +42,7 @@ enum y{<br>}<br>class x{<br>} | Enum declared OutSide | public, default, strictf
 class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, private, protected, static
 
 * Explanation about `java.lang.Enum`
-* Its Base class for all Java Enums.
+ ..* Its Base class for all Java Enums.
 * Its an `abstract` class.
 * Its direct child class of `java.lang.Object`.
 * It implements `Serializable & Comparable` interface.
