@@ -74,7 +74,7 @@ int | Integer | Integer
 #### values()
 * To list out the all constants of Enum, we should use values() of Enum.
 * It will return array of Enum type.
-* The keyword **enum** implicitly provides the `values()` method. This method is not declared either in `java.lang.Enum` or `java.lang.Object`.
+* The keyword **enum** implicitly provides the `values()` method. This method is `NOT` declared either in `java.lang.Enum` or `java.lang.Object`.
 
 #### ordinal()
 *
