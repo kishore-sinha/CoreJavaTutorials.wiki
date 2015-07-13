@@ -37,7 +37,7 @@ enum y{<br>}<br>class x{<br>} | Enum declared OutSide | public, default, strictf
 class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, private, protected, static
 
 * Explanation about `java.lang.Enum`
-..* Its Base class for all Enums.
+**1.  Its Base class for all Enums.
 
 ## Use of Enum in Switch-Case
 * Due to `AutoBoxing` & `AutoUnBoxing` concept, Wrapper class object plus Enum is allowed to Switch-Case. <br>
