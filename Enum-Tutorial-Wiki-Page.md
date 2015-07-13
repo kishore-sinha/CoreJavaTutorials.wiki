@@ -92,3 +92,9 @@ int | Integer | Integer
 * In Java Enum, list of constant must be declare at the first line and must end with semicolon(;), before declaring any other member variables or methods. Otherwise, compiler will throw exception.
 * In Java Enum, if constant is NOT declared but declared any member variable or method, then at-least semicolon(;) must be there at the first line for Enum class to compile successfully.
 * Empty Java Enum is valid Java Syntax. where is nothing is declared, but of no use.
+
+## Constructor with Enum
+* Java Enum can contain constructor.
+* Since all the constants inside Enum static , at the time to loading Enum class, automatically static objects will be created and for every object constructor will be executed.
+* In Enum, constructor will be executed at the time Enum class loading.
+* How many times the constructor is executed depends upon the number of constants defined in the Enum.
