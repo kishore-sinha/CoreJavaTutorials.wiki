@@ -98,3 +98,5 @@ int | Integer | Integer
 * Since all the constants inside Enum static , at the time to loading Enum class, automatically static objects will be created and for every object constructor will be executed.
 * In Enum, constructor will be executed at the time Enum class loading.
 * How many times the constructor is executed depends upon the number of constants defined in the Enum.
+* However Enum contains constructor, but we can not create Enum object explicitly using `new` operator, otherwise compiler will throw compile time exception `enum type may not be instantiated`.
+* Also we can not access or call Enum constructor, it should get called at the time of Enum class loading `ONLY`.
