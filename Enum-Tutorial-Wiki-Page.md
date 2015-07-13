@@ -41,8 +41,8 @@ Valid Enum Declaration | Enum Declaration Type | Allowed Modifiers
 enum y{<br>}<br>class x{<br>} | Enum declared OutSide | public, default, strictfp
 class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, private, protected, static
 
-* Explanation about `java.lang.Enum`
- ..* Its Base class for all Java Enums.
+#### Explanation about `java.lang.Enum`
+* Its `Base Class` for all Java Enums.
 * Its an `abstract` class.
 * Its direct child class of `java.lang.Object`.
 * It implements `Serializable & Comparable` interface.
@@ -69,3 +69,4 @@ int | Integer | Integer
 * Even at declaring Enum use of `extends java.lang.Enum` is not valid. Compiler will throw exception.
 
 * Enum can implement any number of Interface.
+
