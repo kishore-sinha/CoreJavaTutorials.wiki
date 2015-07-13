@@ -78,26 +78,31 @@ int | Integer | Integer
 
 #### ordinal()
 * It gives the ordinal value of each constant of Enum. It exactly like array index.
-* The ordinal value start with 0.
+* The ordinal value `start with 0`.
 * This is defined in `java.lang.Enum` class.
 
 ## Java Enum Speciality
 * Java Enum is more powerful than old language Enum.
 * Java Enum can handle member variable, member methods, constructors other than constants. It can very well works as normal java class.
-* We can define main() method inside Enum and can be executed from command prompt.
-* Inside Java Enum, we can not declare abstract method.
+* We can define `main()` method inside Enum and can be executed from command prompt.
+* Inside Java Enum, we can `NOT` declare `abstract` method.
 
 **Rules to use Enum**
 * Inside Java Enum, if we declare any member variables or methods in addition to constants, then list of constants `compulsory` ends with `semicolon(;)`.
 * If `ONLY` list of constants are declared then `semicolon(;) is optional`.
 * In Java Enum, list of constant must be declare at the first line and must end with semicolon(;), before declaring any other member variables or methods. Otherwise, compiler will throw exception.
-* In Java Enum, if constant is NOT declared but declared any member variable or method, then at-least semicolon(;) must be there at the first line for Enum class to compile successfully.
-* Empty Java Enum is valid Java Syntax. where is nothing is declared, but of no use.
+* In Java Enum, if constant is `NOT` declared but declared any member variable or method, then at-least semicolon(;) must be there at the first line for Enum class to compile successfully.
+* `Empty` Java Enum is valid Java Syntax. inside nothing is declared, but of no use.
 
 ## Constructor with Enum
 * Java Enum can contain constructor.
-* Since all the constants inside Enum static , at the time to loading Enum class, automatically static objects will be created and for every object constructor will be executed.
+* Since all the constants inside Enum `static`, at the time of loading Enum class, automatically static objects will be created and for every object constructor will be executed.
 * In Enum, constructor will be executed at the time Enum class loading.
 * How many times the constructor is executed depends upon the number of constants defined in the Enum.
 * However Enum contains constructor, but we can not create Enum object explicitly using `new` operator, otherwise compiler will throw compile time exception `enum type may not be instantiated`.
 * Also we can not access or call Enum constructor, it should get called at the time of Enum class loading `ONLY`.
+
+```
+KF ==> public static final Beer KF = new Beer(); // No-Arg Constructor will be called.
+KF(100) ==> public static final Beer KF = new Beer(100); // Constructor with price argument will be called.
+```
