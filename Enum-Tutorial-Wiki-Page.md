@@ -85,6 +85,10 @@ int | Integer | Integer
 * Java Enum is more powerful than old language Enum.
 * Java Enum can handle member variable, member methods, constructors other than constants. It can very well works as normal java class.
 * We can define main() method inside Enum and can be executed from command prompt.
-* Inside Java Enum, if we declare any member variable or method in addition to constant, then `semicolon(;) is mandatory` at the end of constants declaration.
-* If only constants are declared then semicolon(;) is optional.
 
+**Rules to use Enum**
+* Inside Java Enum, if we declare any member variables or methods in addition to constants, then list of constants `compulsory` ends with `semicolon(;)`.
+* If `ONLY` list of constants are declared then `semicolon(;) is optional`.
+* In Java Enum, list of constant must be declare at the first line and must end with semicolon(;), before declaring any other member variables or methods. Otherwise, compiler will throw exception.
+* In Java Enum, if constant is NOT declared but declared any member variable or method, then at-least semicolon(;) must be there at the first line for Enum class to compile successfully.
+* Empty Java Enum is valid Java Syntax. where is nothing is declared, but of no use.
