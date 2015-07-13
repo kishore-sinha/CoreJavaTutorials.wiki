@@ -80,3 +80,11 @@ int | Integer | Integer
 * It gives the ordinal value of each constant of Enum. It exactly like array index.
 * The ordinal value start with 0.
 * This is defined in `java.lang.Enum` class.
+
+## Java Enum Speciality
+* Java Enum is more powerful than old language Enum.
+* Java Enum can handle member variable, member methods, constructors other than constants. It can very well works as normal java class.
+* We can define main() method inside Enum and can be executed from command prompt.
+* Inside Java Enum, if we declare any member variable or method in addition to constant, then `semicolon(;) is mandatory` at the end of constants declaration.
+* If only constants are declared then semicolon(;) is optional.
+
