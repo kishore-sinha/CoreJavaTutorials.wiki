@@ -85,6 +85,7 @@ int | Integer | Integer
 * Java Enum is more powerful than old language Enum.
 * Java Enum can handle member variable, member methods, constructors other than constants. It can very well works as normal java class.
 * We can define main() method inside Enum and can be executed from command prompt.
+* Inside Java Enum, we can not declare abstract method.
 
 **Rules to use Enum**
 * Inside Java Enum, if we declare any member variables or methods in addition to constants, then list of constants `compulsory` ends with `semicolon(;)`.
