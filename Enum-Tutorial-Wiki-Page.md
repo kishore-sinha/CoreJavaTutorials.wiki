@@ -117,4 +117,21 @@ KF(100) ==> public static final Beer KF = new Beer(100); // Constructor with pri
 ```
 
 ## Enum with Import
-*
+* If we want to use Enum constant outside the declared package then normal import and static import must be required.
+```
+package pack1;
+
+enum color {
+   RED, GREEN;
+}
+
+package pack2;
+import pack1.color.RED;(or *)
+import static pack1.color.GREEN;(or *)
+class Test {
+   psvm(String[] arg) {
+      SOP(color.RED); // normal import is required.
+      SOP(GREEN); // static import is required.
+   }
+}
+```
