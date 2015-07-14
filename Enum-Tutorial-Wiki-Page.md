@@ -140,5 +140,5 @@ class Test {
 
 enum | Enum | Enumeration
 ---- | ---- | -----------
-`keyword`, introduced in `Java 1.5` | `Class` present in `java.lang` package | `Interface` present in `java.util`   package
-Used to define a group of named constant | Its Base class for all enums | Used to get the object from Collection one by one, like a cursor.
+**keyword**, introduced in `Java 1.5` | **Class** present in `java.lang` package | **Interface** present in `java.util`   package
+Used to define a group of named constants. | Its Base Class for all enums. Every enum is a Direct Child class of Enum Class | Used to get the object from Collection one by one. Its a cursor.
