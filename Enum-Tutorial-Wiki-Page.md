@@ -28,6 +28,21 @@ class Direction {
    public static final Direction WEST = new Direction();
 }
 ```
+* Whatever methods we can call on normal java object, all those methods we can call on Enum constants. Like, equal(), hashCode(), ==, 
+
+```
+Direction.NORTH.equal(Direction.SOUTH) - is Valid
+Direction.NORTH.hashCode() == Direction.SOUTH.hashCode() - is Valid
+Direction.NORTH.ordinal() > Direction.SOUTH.ordinal() - is Valid
+Direction.NORTH > Direction.SOUTH - is NOT Valid
+```
+
+#### Explanation about `java.lang.Enum`
+* Its `Base Class` for all Java Enums.
+* Its an `abstract` class.
+* Its direct child class of `java.lang.Object`.
+* It implements `Serializable & Comparable` interface.
+
 
 ## Enum Declaration & Usage
 * Enum constant is accessed using class name, as it is already declared as static.
@@ -40,12 +55,6 @@ Valid Enum Declaration | Enum Declaration Type | Allowed Modifiers
 ---------------------- | --------------------- | -----------------
 enum y{<br>}<br>class x{<br>} | Enum declared OutSide | public, default, strictfp
 class x{<br>enum y{}<br>} | Enum declared Inside  | public, default, strictfp, private, protected, static
-
-#### Explanation about `java.lang.Enum`
-* Its `Base Class` for all Java Enums.
-* Its an `abstract` class.
-* Its direct child class of `java.lang.Object`.
-* It implements `Serializable & Comparable` interface.
 
 ## Use of Enum in Switch-Case
 * Due to `AutoBoxing` & `AutoUnBoxing` concept, Wrapper class object plus Enum is allowed to Switch-Case. <br>
@@ -106,3 +115,6 @@ int | Integer | Integer
 KF ==> public static final Beer KF = new Beer(); // No-Arg Constructor will be called.
 KF(100) ==> public static final Beer KF = new Beer(100); // Constructor with price argument will be called.
 ```
+
+## Enum with Import
+*
