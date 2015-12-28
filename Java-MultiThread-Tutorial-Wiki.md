@@ -2,7 +2,7 @@ Java MultiThread Tutorial Wiki
 
 # Introduction
 * **Thread :**  Flow of execution
-### Multitasking
+#### Multitasking
 Executing several task simultaneously is a concept of multitasking. There are two types of multitasking.
 
 * **Process Based Multitasking  :**
@@ -50,12 +50,16 @@ class ThreadDemo
    
 #### By implementing Runnable Interface
 
-### Thread Scheduler
+**Thread Scheduler**
 * It is part of JVM.
 * It is responsible to schedule threads i.e; if multiple threads are waiting to get chance of execution then in which order threads will be executed is decided by Thread Scheduler.
 * We can not expect algorithm followed by Thread Scheduler, it is varied from JVM to JVM. Hence we can not expect threads execution order & exact output. We can ONLY provide several outputs.
-* 
 
+**Difference Between t.start() & t.run()**
+* In the case of t.start(), a new thread will be created by Thread Class which is responsible for the execution of run() method.
+* But in case of t.run(), new thread will not be created & run() method will be executed just like a normal method call by main thread.
+* Hence in the above program, if we replace t.start() with t.run(), then output is Child Thread followed by Main Thread.
+* This total output produced by only main thread.
 
 # Getting & Setting Name of Thread
 
