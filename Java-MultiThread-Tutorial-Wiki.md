@@ -10,6 +10,8 @@ Executing several task simultaneously where each task is separate independent pr
 **Thread Based Multitasking  :**
 Executing several task simultaneously where each task is separate independent part of same program is called Thread Based multitasking and each independent part is called a Thread. It is best suitable at programmatic level.
 
+* Whether Process based or Thread based multitasking, the main purpose is to reduce response time of system and to improve performance.
+
 # Ways to define Thread
 
 # Getting & Setting Name of Thread
