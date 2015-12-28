@@ -143,7 +143,36 @@ main method
 * this output is produced by only main thread.
 ```
 * It is not recommended to override start() method, otherwise don't go for multithreading concept.
-**Overriding of start() method**
+
+**Use of super.start() in Override of start() method**
+```
+class MyThread extends Thread
+{
+   public void start(){
+      super.start();
+      System.out.println("start method");
+   }
+   public void run(){
+      System.out.println("run method");
+   }
+}
+
+class ThreadDemo
+{
+    public static void main(String arg[]){
+        MyThread t = new MyThread();
+        t.start();
+        System.out.println("main method");
+    }
+}
+Output : 
+start method
+run method
+main method
+```
+* In this case, new thread will be created by calling super.start() and then run() method will be called.
+
+
 #### By implementing Runnable Interface
 
 # Getting & Setting Name of Thread
