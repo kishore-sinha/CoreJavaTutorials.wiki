@@ -21,7 +21,8 @@ Executing several task simultaneously where each task is separate independent pa
 * When compared with old languages, developing multithreaded applications in Java is very easy. Java provides inbuilt support for multi threading with rich API(Thread, Runnable, ThreadGroup....).
 
 # Ways to define Thread
-* We can define a Thread in following two ways
+* We can define a Thread in following two ways.
+
 #### By extending Thread Class
 ```
 class MyThread extends Thread
