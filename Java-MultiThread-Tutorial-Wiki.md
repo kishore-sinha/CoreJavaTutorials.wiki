@@ -12,9 +12,9 @@ Executing several task simultaneously where each task is separate independent pa
 
 * Whether Process based or Thread based multitasking, the main purpose is to reduce response time of system and to improve performance.
 * The main application of multithreading are following
-1. To develop multimedia graphic
-2. To develop animations
-3. To develop video games
+   1. To develop multimedia graphic
+   2. To develop animations
+   3. To develop video games
 
 # Ways to define Thread
 
