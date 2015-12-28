@@ -3,8 +3,10 @@ Java MultiThread Tutorial Wiki
 # Introduction
 ### Multitasking
 Executing several task simultaneously is a concept of multitasking. There are two types of multitasking.
+
 **Process Based Multitasking**
 Executing several task simultaneously where each task is separate independent program (process) is called process based multitasking. Example, while typing java program in editor, we can listen audio song from the same system and at the time we can download from file from internet. All these task will be executed simultaneously and independent of each other. Hence it is process based multitasking. It is based suitable at OS level.
+
 **Thread Based Multitasking**
 
 # Ways to define Thread
