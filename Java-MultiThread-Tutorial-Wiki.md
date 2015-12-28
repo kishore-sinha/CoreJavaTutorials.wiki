@@ -1,6 +1,7 @@
 Java MultiThread Tutorial Wiki
 
 # Introduction
+* **Thread :**  Flow of execution
 ### Multitasking
 Executing several task simultaneously is a concept of multitasking. There are two types of multitasking.
 
@@ -20,6 +21,12 @@ Executing several task simultaneously where each task is separate independent pa
 * When compared with old languages, developing multithreaded applications in Java is very easy. Java provides inbuilt support for multi threading with rich API(Thread, Runnable, ThreadGroup....).
 
 # Ways to define Thread
+* We can define a Thread in following two ways
+    1. By extending Thread Class
+    2. By implementing Runnable Interface
+
+### By extending Thread Class
+
 
 # Getting & Setting Name of Thread
 
