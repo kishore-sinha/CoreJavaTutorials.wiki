@@ -117,6 +117,31 @@ Output : no output
 * It is highly recommended to override run() method otherwise don't go for multithread concept.
 
 **Overriding of start() method**
+* If we override start() method, then our start() method will be executed just like a normal method call & new thread will not be created.
+```
+class MyThread extends Thread
+{
+   public void start(){
+      System.out.println("start method");
+   }
+   public void run(){
+      System.out.println("run method");
+   }
+}
+
+class ThreadDemo
+{
+    public static void main(String arg[]){
+        MyThread t = new MyThread();
+        t.start();
+        System.out.println("main method");
+    }
+}
+Output : 
+start method
+main method
+* this output is produced by only main thread.
+```
 
 #### By implementing Runnable Interface
 
