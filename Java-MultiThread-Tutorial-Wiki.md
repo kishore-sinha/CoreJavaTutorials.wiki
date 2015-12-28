@@ -142,6 +142,7 @@ start method
 main method
 * this output is produced by only main thread.
 ```
+* It is not recommended to override start() method, otherwise don't go for multithreading concept.
 
 #### By implementing Runnable Interface
 
