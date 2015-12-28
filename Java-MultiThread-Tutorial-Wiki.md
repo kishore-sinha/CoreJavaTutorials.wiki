@@ -37,15 +37,16 @@ class MyThread extends Thread
 class ThreadDemo
 {
     public static void main(String arg[]){
-        MyThread t = new MyThread(); ----> Thread Instantiation
-        t.start(); ----> Starting of a Thread
+        MyThread t = new MyThread(); //----> Thread Instantiation
+        t.start(); //----> Starting of a Thread
         for(int j=0;j<10;j++){
            System.out.println("Main Thread");
         }
     }
 }
 ```
-    2. By implementing Runnable Interface
+   
+ 2. By implementing Runnable Interface
 
 ### By extending Thread Class
 
