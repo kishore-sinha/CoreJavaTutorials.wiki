@@ -69,7 +69,7 @@ start()
 1. Register this thread with Thread Scheduler.
 2. Perform all other mandatory activities.
 3. Invoke run() method.
-
+}
 ```
 
 **Overloading of run() method**
@@ -93,6 +93,26 @@ class ThreadDemo
     }
 }
 Output : no-arg run
+```
+
+**Not Overriding run() method**
+* If we are not overriding run() method then Thread Class run() method will be executed which has empty implementation.
+* Hence we will not get any output.
+
+```
+class MyThread extends Thread
+{
+   
+}
+
+class ThreadDemo
+{
+    public static void main(String arg[]){
+        MyThread t = new MyThread();
+        t.start();
+    }
+}
+Output : 
 ```
 
 #### By implementing Runnable Interface
