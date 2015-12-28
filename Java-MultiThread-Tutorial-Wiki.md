@@ -172,7 +172,10 @@ main method
 ```
 * In this case, new thread will be created by calling super.start() and then run() method will be called.
 
-
+**LifeCycle of Thread**
+```
+New/Born State ------t.start()------->Ready/Runnable State ----Thread Scheduler allocate process-------->Running State-----run() completed--------->Dead State
+```
 #### By implementing Runnable Interface
 
 # Getting & Setting Name of Thread
