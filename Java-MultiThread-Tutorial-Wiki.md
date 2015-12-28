@@ -44,9 +44,10 @@ class ThreadDemo
         }
     }
 }
+** Main Thread is responsible of creating Child Thread and will run simultaneously.
 ```
    
- 2. By implementing Runnable Interface
+    2. By implementing Runnable Interface
 
 ### By extending Thread Class
 
