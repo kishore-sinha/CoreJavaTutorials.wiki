@@ -174,8 +174,37 @@ main method
 
 **LifeCycle of Thread**
 ```
-New/Born State ------t.start()------->Ready/Runnable State ----Thread Scheduler allocate process-------->Running State-----run() completed--------->Dead State
+New/Born State ------t.start()------->Ready/Runnable State ----Thread Scheduler allocate process-------->
+Running State-----run() completed--------->Dead State
 ```
+
+**IllegalThreadStateException**
+
+* After starting a thread, if we are trying to re-start the same thread then we will get runtime exception saying IllegalThreadStateException.
+
+```
+class MyThread extends Thread
+{
+   public void run(){
+      System.out.println("run method");
+   }
+}
+
+class ThreadDemo
+{
+    public static void main(String arg[]){
+        MyThread t = new MyThread();
+        t.start();
+        System.out.println("main method");
+        t.start();
+    }
+}
+Output : 
+run method
+main method
+RunTimeException : IllegalThreadStateException
+```
+
 #### By implementing Runnable Interface
 
 # Getting & Setting Name of Thread
