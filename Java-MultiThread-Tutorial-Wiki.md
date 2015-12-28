@@ -47,8 +47,6 @@ class ThreadDemo
 }
 ** Main Thread is responsible of creating Child Thread and will run simultaneously.
 ```
-   
-#### By implementing Runnable Interface
 
 **Thread Scheduler**
 * It is part of JVM.
@@ -60,6 +58,21 @@ class ThreadDemo
 * But in case of t.run(), new thread will not be created & run() method will be executed just like a normal method call by main thread.
 * Hence in the above program, if we replace t.start() with t.run(), then output is Child Thread followed by Main Thread.
 * This total output produced by only main thread.
+
+**Importance of Thread Class start() method**
+* It is responsible to register thread with Thread Scheduler & all other mandatory activities. Hence without executing Thread case start(), there is no chance of starting Thread in Java.
+* Due to this, it is considered as heart of multithreading.
+
+```
+start()
+{
+1. Register this thread with Thread Scheduler.
+2. Perform all other mandatory activities.
+3. Invoke run() method.
+```
+
+
+#### By implementing Runnable Interface
 
 # Getting & Setting Name of Thread
 
