@@ -17,6 +17,8 @@ Executing several task simultaneously where each task is separate independent pa
    3. To develop video games
    4. To develop web/Application servers etc
 
+* When compared with old languages, developing multithreaded applications in Java is very easy. Java provides inbuilt support for multi threading with rich API(Thread, Runnable, ThreadGroup....).
+
 # Ways to define Thread
 
 # Getting & Setting Name of Thread
