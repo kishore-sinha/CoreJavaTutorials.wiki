@@ -15,6 +15,7 @@ Executing several task simultaneously where each task is separate independent pa
    1. To develop multimedia graphic
    2. To develop animations
    3. To develop video games
+   4. To develop web/Application servers etc
 
 # Ways to define Thread
 
