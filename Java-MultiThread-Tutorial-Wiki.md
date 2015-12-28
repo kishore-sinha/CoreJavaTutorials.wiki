@@ -47,9 +47,13 @@ class ThreadDemo
 ** Main Thread is responsible of creating Child Thread and will run simultaneously.
 ```
    
-    2. By implementing Runnable Interface
+ 2. By implementing Runnable Interface
 
-### By extending Thread Class
+### Thread Scheduler
+* It is part of JVM.
+* It is responsible to schedule threads i.e; if multiple threads are waiting to get chance of execution then in which order threads will be executed is decided by Thread Scheduler.
+* We can not expect algorithm followed by Thread Scheduler, it is varied from JVM to JVM. Hence we can not expect threads execution order & exact output. We can ONLY provide several outputs.
+* 
 
 
 # Getting & Setting Name of Thread
