@@ -23,6 +23,28 @@ Executing several task simultaneously where each task is separate independent pa
 # Ways to define Thread
 * We can define a Thread in following two ways
     1. By extending Thread Class
+```
+class MyThread extends Thread
+{
+   public void run(){
+      for(int i=0;i<10;i++){
+         System.out.println("Child Thread");
+      }
+   }
+}
+** This is called defining a Thread. Code inside run() method is called Job.
+
+class ThreadDemo
+{
+    public static void main(String arg[]){
+        MyThread t = new MyThread(); ----> Thread Instantiation
+        t.start(); ----> Starting of a Thread
+        for(int j=0;j<10;j++){
+           System.out.println("Main Thread");
+        }
+    }
+}
+```
     2. By implementing Runnable Interface
 
 ### By extending Thread Class
