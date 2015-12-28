@@ -112,8 +112,11 @@ class ThreadDemo
         t.start();
     }
 }
-Output : 
+Output : no output
 ```
+* It is highly recommended to override run() method otherwise don't go for multithread concept.
+
+**Overriding of start() method**
 
 #### By implementing Runnable Interface
 
