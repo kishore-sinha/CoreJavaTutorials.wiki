@@ -22,7 +22,7 @@ Executing several task simultaneously where each task is separate independent pa
 
 # Ways to define Thread
 * We can define a Thread in following two ways
-    1. By extending Thread Class
+#### By extending Thread Class
 ```
 class MyThread extends Thread
 {
@@ -47,7 +47,7 @@ class ThreadDemo
 ** Main Thread is responsible of creating Child Thread and will run simultaneously.
 ```
    
- 2. By implementing Runnable Interface
+#### By implementing Runnable Interface
 
 ### Thread Scheduler
 * It is part of JVM.
