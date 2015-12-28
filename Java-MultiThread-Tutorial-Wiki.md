@@ -69,8 +69,31 @@ start()
 1. Register this thread with Thread Scheduler.
 2. Perform all other mandatory activities.
 3. Invoke run() method.
+
 ```
 
+**Overloading of run() method**
+* Overloading of run() method is always possible. But Thread class start() method can invoke no-arg run() method. The other overloaded method we have to call explicitly like a normal method call.
+```
+class MyThread extends Thread
+{
+   public void run(){
+        System.out.println("no-arg run");
+   }
+   public void run(int i){
+        System.out.println("int-arg run");
+   }
+}
+
+class ThreadDemo
+{
+    public static void main(String arg[]){
+        MyThread t = new MyThread();
+        t.start();
+    }
+}
+Output : no-arg run
+```
 
 #### By implementing Runnable Interface
 
