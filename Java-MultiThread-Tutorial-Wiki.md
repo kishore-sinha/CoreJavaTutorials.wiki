@@ -143,7 +143,7 @@ main method
 * this output is produced by only main thread.
 ```
 * It is not recommended to override start() method, otherwise don't go for multithreading concept.
-
+**Overriding of start() method**
 #### By implementing Runnable Interface
 
 # Getting & Setting Name of Thread
