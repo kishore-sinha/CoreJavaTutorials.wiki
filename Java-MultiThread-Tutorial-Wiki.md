@@ -264,7 +264,10 @@ In the second approach, while implementing Runnable interface we can extend any 
      2. Thread t = new Thread(Runnable r);
      3. Thread t = new Thread(String name);
      4. Thread t = new Thread(Runnable r, String name);
-     5. Thread t = new Thread();
+     5. Thread t = new Thread(ThreadGroup g, Runnable r);
+     6. Thread t = new Thread(ThreadGroup g, String name);
+     7. Thread t = new Thread(ThreadGroup g, Runnable r, String name);
+     8. Thread t = new Thread(ThreadGroup g, Runnable r, String name, long stackTrace);
 
 
 # Getting & Setting Name of Thread
