@@ -223,11 +223,12 @@ class MyRunnable implements Runnable
       }
    }
 }
+* This is called Defining a Thread
 
 class ThreadDemo
 {
     public static void main(String arg[]){
-        MyRunnable r = new MyRunnable();
+        MyRunnable r = new MyRunnable(); //--->Creating Runnable Object
         Thread t = new Thread(r);
         t.start();            |-------> Target Runnable
         for(int j=0;j<10;j++){
@@ -235,7 +236,17 @@ class ThreadDemo
         }
     }
 }
+Output : Mixed output & can not tell exact output
 ```
+**Various Cases**
+
+```
+MyRunnable r = new MyRunnable();
+Thread t1 = new Thread();
+Thread t2 = new Thread(r);
+```
+
+
 # Getting & Setting Name of Thread
 
 # Thread Priority
