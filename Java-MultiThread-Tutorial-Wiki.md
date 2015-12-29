@@ -253,8 +253,19 @@ Thread t2 = new Thread(r);
   6. r.run() -- MyRunnable class run() method will be called just like normal method call.
 
 * **Best way to define Thread :**   Implements Runnable approach is recommended. 
+
 In first approach, class always extends Thread class, there is no chance of extending any other class. Hence we are missing inheritance benefit.
+
 In the second approach, while implementing Runnable interface we can extend any other class. Hence we won't miss inheritance benefit.
+
+**Thread Class Constructors**
+
+     1. Thread t = new Thread();
+     2. Thread t = new Thread(Runnable r);
+     3. Thread t = new Thread(String name);
+     4. Thread t = new Thread(Runnable r, String name);
+     5. Thread t = new Thread();
+
 
 # Getting & Setting Name of Thread
 
