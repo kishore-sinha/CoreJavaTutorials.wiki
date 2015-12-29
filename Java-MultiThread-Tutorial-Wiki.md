@@ -245,6 +245,13 @@ MyRunnable r = new MyRunnable();
 Thread t1 = new Thread();
 Thread t2 = new Thread(r);
 ```
+1. t1.start() -- New thread will be created which is responsible for the execution of Thread class run() method, which has empty implementation.
+2. t1.run() -- NO new thread will be created & Thread class run() method will be executed just like normal method call.
+3. t2.start() -- New thread will be created which is responsible for the execution of MyRunnable class run() method.
+4. t2.run() -- NO New thread will be created & MyRunnable run() method will be executed just like normal method call.
+5. r.start() -- CE: can not find symbol : method start()
+6. r.run() -- MyRunnable class run() method will be called just like normal method call.
+
 
 
 # Getting & Setting Name of Thread
