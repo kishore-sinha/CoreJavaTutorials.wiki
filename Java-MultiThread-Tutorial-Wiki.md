@@ -252,7 +252,9 @@ Thread t2 = new Thread(r);
   5. r.start() -- Get CE: can not find symbol : method start()
   6. r.run() -- MyRunnable class run() method will be called just like normal method call.
 
-
+* **Best way to define Thread :**   Implements Runnable approach is recommended. 
+In first approach, class always extends Thread class, there is no chance of extending any other class. Hence we are missing inheritance benefit.
+In the second approach, while implementing Runnable interface we can extend any other class. Hence we won't miss inheritance benefit.
 
 # Getting & Setting Name of Thread
 
