@@ -207,6 +207,35 @@ RunTimeException : IllegalThreadStateException
 
 #### By implementing Runnable Interface
 
+* We can define a Thread by implementing Runnable interface
+```
+MyThread ------->Thread-------->Runnable
+My Runnable ------------------->Runnable
+```
+* Runnable Interface present in java.lang package, and it contains only one method, public void run().
+
+```
+class MyRunnable implements Runnable
+{
+   public void run(){
+      for(int i=0;i<10;i++){
+         System.out.println("Child Thread");
+      }
+   }
+}
+
+class ThreadDemo
+{
+    public static void main(String arg[]){
+        MyRunnable r = new MyRunnable();
+        Thread t = new Thread(r);
+        t.start();            |-------> Target Runnable
+        for(int j=0;j<10;j++){
+            System.out.println("Main Thread");
+        }
+    }
+}
+```
 # Getting & Setting Name of Thread
 
 # Thread Priority
