@@ -382,6 +382,10 @@ order & exact output.
         3. sleep()
 
 #### yield() method ####
+* Purpose : It causes to pause current executing thread to give the chance for waiting threads of same priority.
+* If there is no waiting thread or all waiting threads have low priority then same current thread can continue its execution.
+* If multiple threads are waiting with same priority then which waiting thread will get chance we can not expect. It depends on Thread scheduler.
+* The thread which is yielded, moved to waiting state, and when it will get the chance once again, it depends on Thread scheduler. We can not expect exactly.
 
 #### join() method ####
 
