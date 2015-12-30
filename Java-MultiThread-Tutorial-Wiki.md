@@ -414,12 +414,16 @@ class ThreadYieldDemo
     }
 }
 
-* Child thread always call yield() method because of that main thread will get change more number of time & chance of completing main thread first is high.
+* Child thread always call yield() method because of that main thread will get change more number of time 
+& chance of completing main thread first is high.
 ```
 * In the above program, if we comment yield() method then both thread will be executed simultaneously & we can not expect which thread will complete first.
 * Some platforms won't provide proper support for yield() method.
 
 #### join() method ####
+* If a thread wants to wait until completing some other thread then we should go for join() method.
+For example, if a thread t1 wants to wait until completing t2, then t1 has to call `t2.join()`.
+* If t1 executes t2.join() then immediately t1 will be entered into waiting state until t2 completes.
 
 #### sleep() method ####
 
