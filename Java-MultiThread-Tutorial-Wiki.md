@@ -441,7 +441,7 @@ Wedding card distribution thread(t3) has to wait until wedding card printing thr
 
 * Every join() method throws InterruptedException which is checked exception. Hence compulsory we should handle this exception either by using try-catch or by throws keyword.
 
-* **Case-1** : Waiting of main thread until completing child thread
+**Case-1 : ** Waiting of main thread until completing child thread
 
 ```
 class MyThread extends Thread
@@ -472,7 +472,7 @@ class ThreadJoinDemo
 ```
 * If we comment join() then both main & child threads will be executed simultaneously & we can not expect exact output.
 
-* **Case-2** : Waiting of child thread until completing main thread
+**Case-2 : ** Waiting of child thread until completing main thread
 
 ```
 class MyThread extends Thread
@@ -504,11 +504,11 @@ Output :
 ```
 * In the above example, child thread calls join() on main thread object, hence child thread has to wait until completing main thread.
 
-* **Case-3** :
+**Case-3 : **
 * If main thread calls join() on child thread object & child thread calls join on main thread object, then both threads will wait forever & the program will be pause/stuck.
 * This is something like deadlock.
 
-* **Case-4** : Thread call join() on same thread
+**Case-4 : ** Thread call join() on same thread
 * If a thread calls join() method on the same thread itself, then the program will be stuck. Like deadlock.
 * Thread has to wait infinite amount of time.
 
