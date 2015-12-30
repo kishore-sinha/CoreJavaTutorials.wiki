@@ -321,7 +321,7 @@ My Thread Name
 
 * Allowed priority value range 1 to 10 other wise RuntimeException:IllegalArgumentExection.
 
-### Default Priority ###
+#### Default Priority ####
 * The default priority only for the main thread is 5.
 * But for all remaining threads default priority will be inherited from parent to child. ie; whatever priority parent thread has the same priority will be there for child thread.
 * Thread will creates the child Thread is called parent thread. In below example. main thread is parent thread and MyThread is child thread.
@@ -348,8 +348,44 @@ Output :
 * If we comment code to set priority, then child thread priority will become 5.
 ```
 
+* Another example of setPriority
+```
+class MyThread extends Thread
+{
+   public void run(){
+      for(int i=0;i<10;i++){
+         System.out.println("Child Thread");
+      }
+   }
+}
+
+class ThreadDemo
+{
+    public static void main(String arg[]){
+        MyThread t = new MyThread();
+        t.setPriority(10);
+        t.start(); 
+        for(int j=0;j<10;j++){
+           System.out.println("Main Thread");
+        }
+    }
+}
+
+OutPut: Ideal output should be First child thread should be executed first because of high priority & then main thread should get executed. But it may not provide expected output due to platform dependencies.
+
+* If we comment setPriority line then main & child will have same priority 5 and hence we can not execution 
+order & exact output.
+```
+* Some platforms won't provide proper support for thread priorities.
 
 # Methods to prevent Thread Execution
+* We can prevent thread execution by using following methods.
+
+        1. yield()
+        2. join()
+        3. sleep()
+
+#### yield() method ####
 
 # Synchronization
 
