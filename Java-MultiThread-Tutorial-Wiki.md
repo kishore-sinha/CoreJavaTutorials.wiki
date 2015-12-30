@@ -414,8 +414,8 @@ class ThreadYieldDemo
     }
 }
 
-* Child thread always call yield() method because of that main thread will get change more number of time 
-& chance of completing main thread first is high.
+* Child thread always call yield() method because of that main thread will get change 
+more number of time & chance of completing main thread first is high.
 ```
 * In the above program, if we comment yield() method then both thread will be executed simultaneously & we can not expect which thread will complete first.
 * Some platforms won't provide proper support for yield() method.
@@ -435,9 +435,9 @@ Wedding card printing thread(t2) has to wait until venue fixing thread(t1) compl
 Wedding card distribution thread(t3) has to wait until wedding card printing thread(t2) completion. Hence t3 has to call t2.join().
 * There are three overloaded join() method.
 
-       1. public final void join() throws InterruptedException
-       2. public final void join(long ms) throws InterruptedException
-       3. public final void join(long ms, int ns) throws InterruptedException
+          1. public final void join() throws InterruptedException
+          2. public final void join(long ms) throws InterruptedException
+          3. public final void join(long ms, int ns) throws InterruptedException
 
 * Every join() method throws InterruptedException which is checked exception. Hence compulsory we should handle this exception either by using try-catch or by throws keyword.
 
