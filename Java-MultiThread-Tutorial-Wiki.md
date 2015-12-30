@@ -433,13 +433,44 @@ Wedding card distribution(t3)~~~~~~~t2.join()~~~~
 ```
 Wedding card printing thread(t2) has to wait until venue fixing thread(t1) completion. Hence t2 has to call t1.join().
 Wedding card distribution thread(t3) has to wait until wedding card printing thread(t2) completion. Hence t3 has to call t2.join().
-* There are three overloaded join() method.
+* There are three overloaded join() methods.
 
           1. public final void join() throws InterruptedException
           2. public final void join(long ms) throws InterruptedException
           3. public final void join(long ms, int ns) throws InterruptedException
 
 * Every join() method throws InterruptedException which is checked exception. Hence compulsory we should handle this exception either by using try-catch or by throws keyword.
+
+* Case-1 : Waiting of main thread until completing child thread
+
+```
+class MyThread extends Thread
+{
+   public void run(){
+      for(int i=0;i<10;i++){
+         System.out.println("Child Thread");
+         try{
+           Thread.sleep();
+         }catch(InterruptedException e){}
+      }
+   }
+}
+
+class ThreadJoinDemo
+{
+    public static void main(String arg[]) throws InterruptedException {
+        MyThread t = new MyThread();
+        t.start();
+        t.join();
+        for(int j=0;j<10;j++){
+           System.out.println("Main Thread");
+        }
+    }
+}
+
+* Main thread calls join() on Child thread object, hence main thread will wait until completing child thread.
+```
+* If we comment join() then both main & child threads will be executed simultaneously & we can not expect exact output.
 
 
 #### sleep() method ####
