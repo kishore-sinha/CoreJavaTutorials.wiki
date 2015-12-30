@@ -427,9 +427,17 @@ For example, if a thread t1 wants to wait until completing t2, then t1 has to ca
 * Once t2 completes then t1 can continue its execution.
 
 ```
-Wedding Venue(t1)~~~~~~~
-Wedding card printing(t2)~~~~~~~
+Wedding Venue fixing (t1)~~~~~~~
+Wedding card printing(t2)~~~~~~~t1.join()~~~~~
+Wedding card distribution(t3)~~~~~~~t2.join()~~~~
 ```
+Wedding card printing thread(t2) has to wait until venue fixing thread(t1) completion. Hence t2 has to call t1.join().
+Wedding card distribution thread(t3) has to wait until wedding card printing thread(t2) completion. Hence t3 has to call t2.join().
+
+       1. public final void join() throws InterruptedException
+       2. public final void join(long ms) throws InterruptedException
+       3. public final void join(long ms, int ns) throws InterruptedException
+
 
 #### sleep() method ####
 
