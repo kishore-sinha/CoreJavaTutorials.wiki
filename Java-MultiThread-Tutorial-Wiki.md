@@ -283,10 +283,10 @@ class MyThread extends Thread
 class ThreadDemo
 {
     public static void main(String arg[]){
-        System.out.println(Thread.currentThread().getName());
+        System.out.println(Thread.currentThread().getName()); //Current Executing Thread Object
         MyThread t = new MyThread();
-        System.out.println(t.getName());
-        Thread.currentThread().setName("My Thread Name")
+        System.out.println(t.getName()); //Get Thread Name
+        Thread.currentThread().setName("My Thread Name"); //Set Thread Name
         System.out.println(Thread.currentThread().getName());
     }
 }
@@ -295,6 +295,7 @@ main
 Thread-0
 My Thread Name
 ```
+* We can get current executing thread object by using `Thread.currentThread()`.
 
 # Thread Priority
 
