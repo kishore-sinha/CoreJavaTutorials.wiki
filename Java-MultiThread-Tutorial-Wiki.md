@@ -391,7 +391,7 @@ order & exact output.
 ```
 public static native void yield()
 ```
-
+* Code Example
 ```
 class MyThread extends Thread
 {
@@ -441,7 +441,7 @@ Wedding card distribution thread(t3) has to wait until wedding card printing thr
 
 * Every join() method throws InterruptedException which is checked exception. Hence compulsory we should handle this exception either by using try-catch or by throws keyword.
 
-* Case-1 : Waiting of main thread until completing child thread
+* **Case-1** : Waiting of main thread until completing child thread
 
 ```
 class MyThread extends Thread
@@ -471,6 +471,8 @@ class ThreadJoinDemo
 * Main thread calls join() on Child thread object, hence main thread will wait until completing child thread.
 ```
 * If we comment join() then both main & child threads will be executed simultaneously & we can not expect exact output.
+
+* **Case-2** : Waiting of child thread until completing main thread
 
 
 #### sleep() method ####
