@@ -421,9 +421,15 @@ class ThreadYieldDemo
 * Some platforms won't provide proper support for yield() method.
 
 #### join() method ####
-* If a thread wants to wait until completing some other thread then we should go for join() method.
+* Purpose : If a thread wants to wait until completing some other thread then we should go for join() method.
 For example, if a thread t1 wants to wait until completing t2, then t1 has to call `t2.join()`.
 * If t1 executes t2.join() then immediately t1 will be entered into waiting state until t2 completes.
+* Once t2 completes then t1 can continue its execution.
+
+```
+Wedding Venue(t1)~~~~~~~
+Wedding card printing(t2)~~~~~~~
+```
 
 #### sleep() method ####
 
