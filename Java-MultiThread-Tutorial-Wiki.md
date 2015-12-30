@@ -433,10 +433,13 @@ Wedding card distribution(t3)~~~~~~~t2.join()~~~~
 ```
 Wedding card printing thread(t2) has to wait until venue fixing thread(t1) completion. Hence t2 has to call t1.join().
 Wedding card distribution thread(t3) has to wait until wedding card printing thread(t2) completion. Hence t3 has to call t2.join().
+* There are three overloaded join() method.
 
        1. public final void join() throws InterruptedException
        2. public final void join(long ms) throws InterruptedException
        3. public final void join(long ms, int ns) throws InterruptedException
+
+* Every join() method throws InterruptedException which is checked exception. Hence compulsory we should handle this exception either by using try-catch or by throws keyword.
 
 
 #### sleep() method ####
