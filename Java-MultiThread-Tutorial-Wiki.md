@@ -474,6 +474,53 @@ class ThreadJoinDemo
 
 * **Case-2** : Waiting of child thread until completing main thread
 
+```
+class MyThread extends Thread
+{
+   static Thread mt;
+   public void run(){
+      try{
+           mt.join();
+      }catch(InterruptedException e){}
+      for(int i=0;i<10;i++){
+         System.out.println("Child Thread");   
+      }
+   }
+}
+
+class ThreadJoinDemo
+{
+    public static void main(String arg[]) throws InterruptedException {
+        MyThread mt = Thread.currentThread();
+        MyThread t = new MyThread();
+        t.start();
+        for(int j=0;j<10;j++){
+           System.out.println("Main Thread");
+           Thread.sleep();
+        }
+    }
+}
+Output : 
+```
+* In the above example, child thread calls join() on main thread object, hence child thread has to wait until completing main thread.
+
+* **Case-3** :
+* If main thread calls join() on child thread object & child thread calls join on main thread object, then both threads will wait forever & the program will be pause/stuck.
+* This is something like deadlock.
+
+* **Case-4** : Thread call join() on same thread
+* If a thread calls join() method on the same thread itself, then the program will be stuck. Like deadlock.
+* Thread has to wait infinite amount of time.
+
+```
+class Test
+{
+    public static void main(String arg[]) throws InterruptedException {
+        Thread.currentThread().join();
+    }
+}
+```
+
 
 #### sleep() method ####
 
