@@ -392,6 +392,33 @@ order & exact output.
 public static native void yield()
 ```
 
+```
+class MyThread extends Thread
+{
+   public void run(){
+      for(int i=0;i<10;i++){
+         System.out.println("Child Thread");
+         Thread.yield();
+      }
+   }
+}
+
+class ThreadYieldDemo
+{
+    public static void main(String arg[]){
+        MyThread t = new MyThread();
+        t.start();
+        for(int j=0;j<10;j++){
+           System.out.println("Main Thread");
+        }
+    }
+}
+
+* Child thread always call yield() method because of that main thread will get change more number of time & chance of completing main thread first is high.
+```
+* In the above program, if we comment yield() method then both thread will be executed simultaneously & we can not expect which thread will complete first.
+* Some platforms won't provide proper support for yield() method.
+
 #### join() method ####
 
 #### sleep() method ####
