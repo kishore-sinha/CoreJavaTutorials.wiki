@@ -539,13 +539,13 @@ class MyThread extends Thread
 {
    public void run(){
       try{
-            for(int i=0;i<10;i++){
-               System.out.println("I am Lazy Thread");
-               Thread.sleep(2000);
-            }
-        }catch(InterruptedException e){
-            System.out.println("I got interrupted");
-        }
+          for(int i=0;i<10;i++){
+             System.out.println("I am Lazy Thread");
+             Thread.sleep(2000);
+          }
+      }catch(InterruptedException e){
+         System.out.println("I got interrupted");
+      }
    }
 }
 
@@ -564,6 +564,57 @@ I am Lazy Thread
 I got interrupted
 ```
 * In the above program, Main thread interrupts child thread.
+
+* Whenever we are calling interrupt() method, if the target thread not in sleeping state or waiting state then there is no impact of interrupt call immediately.
+* Interrupt call will wait until target thread entered into sleeping or waiting state.
+* If the target thread entered into sleeping or waiting state then immediately interrupt call will interrupt the target thread.
+* If the target thread never entered into sleeping or waiting state in its lifetime, then there is no impact of interrupt call. This is the only case where interrupt call will be wasted.
+
+```
+class MyThread extends Thread
+{
+   public void run(){
+      for(int i=0;i<5000;i++){
+          System.out.println("I am Lazy Thread");
+          Thread.sleep(2000);
+      }
+      System.out.println("I am going into sleeping state");
+      try{
+          Thread.sleep(2000);
+      }catch(InterruptedException e){
+          System.out.println("I got interrupted");
+      }
+   }
+}
+
+class ThreadInterrupWaitDemo
+{
+    public static void main(String arg[]) throws InterruptedException {
+        MyThread t = new MyThread();
+        t.start();
+        t.interrupt();
+        System.out.println("End of Main Thread");
+    }
+}
+Output : 
+End of Main Thread
+5000 times I am Lazy Thread
+I am going into sleeping state
+I got interrupted
+```
+
+* In the above example, interrupt call waited until child completes for loop 5000 times.
+
+**Comparison table of yield(), join() & sleep()**
+
+Property | yield() | join() | sleep()
+-------- | -------- | -------- | --------
+Purpose | Thread wants to pause its execution to give chance for remaining thread of same priority  | Thread wants to wait until completing some other thread | Thread don't want to perform any operation for a particular amount of time.
+Is it overloaded? | NO | YES | YES
+Is it final? | NO | YES | NO
+Is it throws IE exception? | NO | YES | YES
+Is it native method? | YES | NO | sleep(long ms)- native,  sleep(long ms, int ns)- non-native
+Is it static? | YES | NO | YES
 
 # Synchronization
 
