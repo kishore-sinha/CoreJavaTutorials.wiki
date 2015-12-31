@@ -629,6 +629,23 @@ Is it static? | YES | NO | YES
 * Once thread got the lock then it is allowed to execute any synchronized method on that object.Once method execution completes automatically thread releases the lock.
 * Acquiring & releasing lock internally takes care by JVM & programmer not responsible for this activity.
 
+**Lock Concept Example*
+```
+class Test {
+synch m1();
+synch m2();
+m3();
+
+t1 came to execute m1() - start execution of m1()
+t2 came to execute m1() - moves waiting state as t1 is executing
+t3 came to execute m2() - moves waiting state as t1 is executing as lock is acquired by t1
+t4 came to execute m3() - performs immediately
+}
+```
+* While a thread executing synchronized method on the given object, the remaining threads are not allowed to execute any synchronized methods simultaneously on the same object.
+* But remaining remaining threads are allowed to execute non synchronized methods simultaneously.
+* Lock concept is implemented based on object but not based on method.
+
 
 # InterThread Communication
 
