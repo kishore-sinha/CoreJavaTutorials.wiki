@@ -617,6 +617,18 @@ Is it native method? | YES | NO | sleep(long ms)- native,  sleep(long ms, int ns
 Is it static? | YES | NO | YES
 
 # Synchronization
+* Synchronized is a `modifier` applicable only for methods & blocks but not for classes & variables.
+* If multiple threads are trying to operated simultaneously on the same java object then there may be a chance of `data inconsistency` problem.
+* To overcome this problem we should go for `synchronized` keyword.
+* if a method or block declared as synchronized then at a time only one thread is allowed to execute that method or block on the given object so that data inconsistency problem will be resolved.
+* Advantage : We can resolve data inconsistency problems.
+* Dis-Advantage : It increases waiting time of threads & creates performance problems. Hence if there is no specific requirement then it is not recommended to use synchronized keyword.
+* Internally synchronization concept is implemented by using lock. Every object in java has a unique lock.
+* Whenever we are using synchronized keyword then only lock concept will come into picture.
+* If a thread wants to execute synchronized method on the given object, first it has to get lock of that object. 
+* Once thread got the lock then it is allowed to execute any synchronized method on that object.Once method execution completes automatically thread releases the lock.
+* Acquiring & releasing lock internally takes care by JVM & programmer not responsible for this activity.
+
 
 # InterThread Communication
 
