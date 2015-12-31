@@ -524,8 +524,8 @@ class Test
 #### sleep() method ####
 * If a thread don't want to perform any operation for a particular amount of time, then we should go for sleep() method.
 
-              1. public static native void sleep(long ms) throws InterruptedException
-              2. public static void sleep(long ms, int ns) throws InterruptedException
+         1. public static native void sleep(long ms) throws InterruptedException
+         2. public static void sleep(long ms, int ns) throws InterruptedException
 
 * Every sleep() method throws InterruptedException which is checked exception. Hence whenever we are using sleep() compulsory we should handle either by try-catch or by throws keyword.
 
@@ -534,6 +534,35 @@ class Test
 
         1. public void interrupt()
 
+```
+class MyThread extends Thread
+{
+   public void run(){
+      try{
+            for(int i=0;i<10;i++){
+               System.out.println("I am Lazy Thread");
+               Thread.sleep(2000);
+            }
+        }catch(InterruptedException e){
+            System.out.println("I got interrupted");
+        }
+   }
+}
+
+class ThreadInterrupDemo
+{
+    public static void main(String arg[]) throws InterruptedException {
+        MyThread t = new MyThread();
+        t.start();
+        t.interrupt();
+        System.out.println("End of Main Thread");
+    }
+}
+Output : 
+End of Main Thread
+I am Lazy Thread
+I got interrupted
+```
 
 
 # Synchronization
