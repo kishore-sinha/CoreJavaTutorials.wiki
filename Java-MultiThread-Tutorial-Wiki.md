@@ -529,6 +529,12 @@ class Test
 
 * Every sleep() method throws InterruptedException which is checked exception. Hence whenever we are using sleep() compulsory we should handle either by try-catch or by throws keyword.
 
+** How a thread can interrupt another thread **
+* A thread can interrupt a sleeping thread or waiting thread by using interrupt() method of Thread class.
+
+        1. public void interrupt()
+
+
 
 # Synchronization
 
