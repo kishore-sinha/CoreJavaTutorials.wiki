@@ -521,13 +521,13 @@ class Test
 }
 ```
 
-
 #### sleep() method ####
 * If a thread don't want to perform any operation for a particular amount of time, then we should go for sleep() method.
 
               1. public static native void sleep(long ms) throws InterruptedException
               2. public static void sleep(long ms, int ns) throws InterruptedException
 
+* Every sleep() method throws InterruptedException which is checked exception. Hence whenever we are using sleep() compulsory we should handle either by try-catch or by throws keyword.
 
 
 # Synchronization
