@@ -820,7 +820,7 @@ Output : produce proper regular output
 * On the same Display object, One thread is calling displayInt() & other thread is calling displayChar()
 * If displayXXX() method is not synchronized, then output will be irregular.
 
-####Synchronized Block####
+### Synchronized Block ###
 
 
 
