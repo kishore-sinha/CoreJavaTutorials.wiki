@@ -715,6 +715,53 @@ Good Morning :Dhoni 10 times
 * If we are not declaring wish() method as `synchronized` then both threads will be executed simultaneously and hence we will get irregular output. Like Good Morning :Good Morning :YuvRaj
 * If we declare wish() method as `synchronized` then at a time only one thread is allowed execute wish() method on a given Display object. Hence we will get regular output.
 
+**Case Study**
+
+```
+Display d1 = new Display();
+Display d2 = new Display();
+MyThread t1 = new MyThread(d1, "Dhoni");
+MyThread t2 = new MyThread(d2, "YuvRaj");
+t1.start();
+t2.start();
+```
+* Even though wish() method is synchronized, we will get irregular output. Because threads are operating on different java objects.
+* Conclusion : If multiple threads operating on same java object then synchronization is required.
+* If multiple threads are operating on multiple java objects then synchronization is not required.
+
+**Class Level Lock**
+* Every class in java has a unique which is nothing but class level lock.
+* If a thread wants to execute a `static synchronized` method then thread required class level lock.
+* Once thread got class level lock then it is allowed execute any static synchronized method of that class.
+* Once method execution completes, automatically thread releases the lock.
+
+```
+public static synchronized void wish(String name)
+```
+
+* While a thread executing static synchronized method the remaining threads are not allowed to execute static synchronized method of that class simultaneously. But remaining thread are allowed to execute the following method simultaneously.
+
+     1. normal static method()
+     2. synchronized instance method()
+     3. normal instance method()
+
+```
+class Test {
+static synchronized m1();
+static synchronized m2();
+static m3();
+synchronized m4();
+m5();
+
+t1 came to execute m1() - Got class level lock & start execution of m1()
+t2 came to execute m1() - Could not get the class level lock moves waiting state as t1 is executing
+t3 came to execute m2() - Could not get the class level lock moves waiting state as t1 is executing
+t4 came to execute m3() - start execution of m3(), doesn't require lock
+t5 came to execute m4() - Got object level lock & start execution of m4()
+t6 came to execute m4() - start execution of m5(), doesn't require lock
+}
+```
+
 
 # InterThread Communication
 
