@@ -669,13 +669,10 @@ class ReservationSystem{
 ```
 class Display
 {
-   public synchronized void wish(String name)
-   {
-      for(int i=0;i<5;i++)
-      {
+   public synchronized void wish(String name){
+      for(int i=0;i<5;i++){
           System.out.println("Good Morning :");
-          try
-          {
+          try{
               Thread.sleep(2000);
           } catch(InterruptedException e){}
           System.out.println(name);
@@ -826,27 +823,110 @@ Output : produce proper regular output
 * The main `advantage` of synchronized block over synchronized method is , it reduces waiting time of threads and improves performance of the system/application.
 * We can declare synchronized block as follows
 
-     1. To get lock of current object
+1. To get lock of current object
 ```
 synchronized(this){
 //statement
 }
 * If a thread got lock of current object then only it is allowed to execute
 ```
-     2. To get lock of particular object 'b'
+2. To get lock of particular object 'b'
 ```
 synchronized(b){
 //statement
 }
 * If a thread got lock of particular object 'b' then only it is allowed to execute
 ```
-     3. To get lock of class level
+3. To get lock of class level
 ```
 synchronized(Display.class){
 //statement
 }
 * If a thread got lock of 'Display' class then only it is allowed to execute
 ```
+**Synchronized Block Example**
+```
+class Display
+{
+   public void wish(String name){
+   ;;;;;;;;;; //1000 lines of code
+      synchronized(this) {
+          for(int i=0;i<5;i++){
+              System.out.println("Good Morning :");
+              try{
+                  Thread.sleep(2000);
+              } catch(InterruptedException e){}
+              System.out.println(name);
+          }
+      }
+   ;;;;;;;;;; //1000 lines of code
+   }
+}
+
+class MyThread extends Thread
+{
+   Display d;
+   String name;
+   MyThread(Display d, String name) {
+       this.d = d;
+       this.name = name;
+   }
+   public void run(){
+     d.wish(name);
+   }
+}
+
+class SynchronizedDemo
+{
+    public static void main(String arg[]) {
+        Display d = new Display();
+        MyThread t1 = new MyThread(d, "Dhoni");
+        MyThread t2 = new MyThread(d, "YuvRaj");
+        t1.start();
+        t2.start();
+    }
+}
+Output : Only synchronized block section has to be executed by single thread at a time, but other code can be executed by multiple thread.
+Good Morning :YuvRaj 10 times
+Good Morning :Dhoni 10 times
+```
+* Lock concept applicable for object types & class types but not for primitives. Hence we can not pass primitive type as argument to synchronized block. Otherwise we will get compile time error saying unexpected type , found int, required reference.
+
+**FAQs regarding synchronization**
+***
+
+* What is synchronized keyword, where we can apply?
+* Explain advantage of synchronized keyword.
+* Explain dis-advantage of synchronized keyword.
+* What is race condition?
+If multiple threads are operating simultaneously on same java object then there may be a chance of data inconsistency problem. This is called `Race Condition`. We can overcome this problem by using synchronized keyword.
+* What is object lock & when it is required?
+* What is class level lock & when it is required?
+* What is difference between class level lock & object level lock?
+* While a thread executing synchronized method on given object, is remaining threads are allowed any other synchronized method simultaneously on the same object? [**NO**]
+* What is synchronized block?
+* How to declare synchronized block to get lock of current object, class level lock?
+* What is the advantage of synchronized block over synchronized method?
+* Is a thread can acquire multiple locks simultaneously?[**YES**, from different object]
+```
+class X {
+   public synchronized void m1() {
+         //Here thread has lock of X object.
+       Y y = new Y();
+       synchronized(y) {
+           //Here thread has lock of X & Y object.
+           Z z = new Z();
+           synchronized(z) {           
+               //Here thread has lock of X , Y & Z object.           
+           }
+       }
+  }
+}
+* Thread can acquire multiple locks simultaneously but of-course from different objects.
+```
+* What is synchronized statement? [Interview people created terminology]
+The statements present in synchronized method & synchronized blocked are called synchronized statements.
+
 
 
 # InterThread Communication
