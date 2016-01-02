@@ -826,21 +826,21 @@ Output : produce proper regular output
 * The main `advantage` of synchronized block over synchronized method is , it reduces waiting time of threads and improves performance of the system/application.
 * We can declare synchronized block as follows
 
-1. To get lock of current object
+   1. To get lock of current object
 ```
 synchronized(this){
 //statement
 }
 * If a thread got lock of current object then only it is allowed to execute
 ```
-2. To get lock of particular object 'b'
+   2. To get lock of particular object 'b'
 ```
 synchronized(b){
 //statement
 }
 * If a thread got lock of particular object 'b' then only it is allowed to execute
 ```
-3. To get lock of class level
+   3. To get lock of class level
 ```
 synchronized(Display.class){
 //statement
