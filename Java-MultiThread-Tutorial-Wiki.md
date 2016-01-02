@@ -1,6 +1,10 @@
 Java MultiThread Tutorial Wiki
 
 # Introduction
+* Java multithreading concept is implemented by two models.
+1. Green Thread
+2. Native OS model
+
 * **Thread :**  Flow of execution
 #### Multitasking
 Executing several task simultaneously is a concept of multitasking. There are two types of multitasking.
@@ -927,7 +931,7 @@ class X {
 * What is synchronized statement? [Interview people created terminology]
 The statements present in synchronized method & synchronized blocked are called synchronized statements.
 
-
+**Green Thread**
 
 # InterThread Communication
 
