@@ -833,14 +833,14 @@ synchronized(this){
 }
 * If a thread got lock of current object then only it is allowed to execute
 ```
-   2. To get lock of particular object 'b'
+    2. To get lock of particular object 'b'
 ```
 synchronized(b){
 //statement
 }
 * If a thread got lock of particular object 'b' then only it is allowed to execute
 ```
-   3. To get lock of class level
+    3. To get lock of class level
 ```
 synchronized(Display.class){
 //statement
