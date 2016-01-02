@@ -821,7 +821,32 @@ Output : produce proper regular output
 * If displayXXX() method is not synchronized, then output will be irregular.
 
 ### Synchronized Block ###
+* If very few lines of code require synchronization then it is not recommended to declare entire method as synchronized.
+* We have to enclose those few lines of the code by using synchronized block.
+* The main `advantage` of synchronized block over synchronized method is , it reduces waiting time of threads and improves performance of the system/application.
+* We can declare synchronized block as follows
 
+1. To get lock of current object
+```
+synchronized(this){
+//statement
+}
+* If a thread got lock of current object then only it is allowed to execute
+```
+2. To get lock of particular object 'b'
+```
+synchronized(b){
+//statement
+}
+* If a thread got lock of particular object 'b' then only it is allowed to execute
+```
+3. To get lock of class level
+```
+synchronized(Display.class){
+//statement
+}
+* If a thread got lock of 'Display' class then only it is allowed to execute
+```
 
 
 # InterThread Communication
