@@ -665,7 +665,7 @@ class ReservationSystem{
     }
 }
 ```
-**Synchronized Example**
+**Synchronized Example-1**
 ```
 class Display
 {
@@ -674,7 +674,6 @@ class Display
       for(int i=0;i<5;i++)
       {
           System.out.println("Good Morning :");
-          Thread.sleep(2000);
           try
           {
               Thread.sleep(2000);
@@ -761,6 +760,68 @@ t5 came to execute m4() - Got object level lock & start execution of m4()
 t6 came to execute m4() - start execution of m5(), doesn't require lock
 }
 ```
+
+**Synchronized Example-2**
+```
+class Display
+{
+   public synchronized void displayInt(String name){
+      for(int i=0;i<=10;i++){
+          System.out.println(i);
+          try{
+              Thread.sleep(2000);
+          } catch(InterruptedException e){}
+      }
+   }
+   public synchronized void displayChar(String name){
+      for(int i=65;i<=75;i++){
+          System.out.println((char)i);
+          try{
+              Thread.sleep(2000);
+          } catch(InterruptedException e){}
+      }
+   }
+}
+
+class MyThreadInt extends Thread
+{
+   Display d;
+   MyThreadInt(Display d) {
+       this.d = d;
+   }
+   public void run(){
+     d.displayInt();
+   }
+}
+class MyThreadChar extends Thread
+{
+   Display d;
+   MyThreadChar(Display d) {
+       this.d = d;
+   }
+   public void run(){
+     d.displayChar();
+   }
+}
+
+class SynchronizedIntCharDemo
+{
+    public static void main(String arg[]) {
+        Display d = new Display();
+        MyThreadInt t1 = new MyThreadInt(d);
+        MyThreadChar t2 = new MyThreadChar(d);
+        t1.start();
+        t2.start();
+    }
+}
+Output : produce proper regular output
+```
+* Since Display has single object & both thread is executing simultaneously, hence whichever thread got the lock first will complete the execution & other thread will wait, because of same object & synchronized method.
+* On the same Display object, One thread is calling displayInt() & other thread is calling displayChar()
+* If displayXXX() method is not synchronized, then output will be irregular.
+
+####Synchronized Block####
+
 
 
 # InterThread Communication
