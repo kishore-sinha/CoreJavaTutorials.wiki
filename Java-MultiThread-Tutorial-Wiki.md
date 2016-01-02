@@ -646,6 +646,75 @@ t4 came to execute m3() - performs immediately
 * But remaining remaining threads are allowed to execute non synchronized methods simultaneously.
 * Lock concept is implemented based on object but not based on method.
 
+```
+class Test{
+    synchronized area{
+       Whenever performing update operation or where state of object is changing.
+    }
+    non-synchronized area{
+       Whenever performing read operation or where state of object is not changing.
+    }
+}
+
+class ReservationSystem{
+    synchronized bookTicket{
+       //update operation
+    }
+    checkAvailability{
+       //read operation
+    }
+}
+```
+**Synchronized Example**
+```
+class Display
+{
+   public synchronized void wish(String name)
+   {
+      for(int i=0;i<5;i++)
+      {
+          System.out.println("Good Morning :");
+          Thread.sleep(2000);
+          try
+          {
+              Thread.sleep(2000);
+          } catch(InterruptedException e){}
+          System.out.println(name);
+      }
+   }
+}
+
+class MyThread extends Thread
+{
+   Display d;
+   String name;
+   MyThread(Display d, String name) {
+       this.d = d;
+       this.name = name;
+   }
+   public void run(){
+     d.wish(name);
+   }
+}
+
+class SynchronizedDemo
+{
+    public static void main(String arg[]) {
+        Display d = new Display();
+        MyThread t1 = new MyThread(d, "Dhoni");
+        MyThread t2 = new MyThread(d, "YuvRaj");
+        t1.start();
+        t2.start();
+    }
+}
+Output : Until one thread completes execution other thread has to wait.
+Good Morning :YuvRaj 10 times
+Good Morning :Dhoni 10 times
+```
+* On Display object, t1 call wish() method by passing Dhoni as argument and on the same object t2 call wish() method by passing YuvRaj as argument.
+* If we are not declaring wish() method as `synchronized` then both threads will be executed simultaneously and hence we will get irregular output. Like Good Morning :Good Morning :YuvRaj
+* If we declare wish() method as `synchronized` then at a time only one thread is allowed execute wish() method on a given Display object. Hence we will get regular output.
+
 
 # InterThread Communication
 
