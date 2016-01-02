@@ -2,6 +2,7 @@ Java MultiThread Tutorial Wiki
 
 # Introduction
 * Java multithreading concept is implemented by two models.
+
 1. Green Thread
 2. Native OS model
 
