@@ -944,7 +944,7 @@ The statements present in synchronized method & synchronized blocked are called 
 **How to Stop a Thread**
 * We can stop a thread execution by using stop() method of Thread Class.
 
-``public void stop()
+     1. public void stop()
 
 * If we call stop() method then immediately the thread will enter into Dead State.
 * Anyways stop() method is deprecated & not recommended to use.
@@ -953,8 +953,8 @@ The statements present in synchronized method & synchronized blocked are called 
 * We can suspend a thread by using suspend() method of Thread Class then immediately the thread will be entered into suspended state.
 * We can resume a suspended thread by using resume() method of Thread Class then suspended thread can continue its execution.
 
-``public void suspend()
-``public void resume()
+      1. public void suspend()
+      2. public void resume()
 
 * Anyways these methods are deprecated & not recommended to use.
 
