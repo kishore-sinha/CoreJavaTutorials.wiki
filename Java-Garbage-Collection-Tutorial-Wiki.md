@@ -47,6 +47,7 @@ s2 = s1;
 
 **Object created inside a method**
 * Objects which are created inside a method are by default eligible to GC once that method complete execution.
+
 **Example-1**
 
 ```
