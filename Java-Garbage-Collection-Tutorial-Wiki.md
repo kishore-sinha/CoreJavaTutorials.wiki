@@ -11,8 +11,12 @@ Welcome to the Java Garbage Collection Tutorial wiki!
 * Due to this failing Java program due to memory issue is very less.
 
 # Ways to make Object eligible for Garbage Collection
+* Programmer not responsible to destroy object but it is highly recommended to make object eligible GC.
+* If an Object does not contain any reference variable then that object is eligible for GC.
+* Following are the 4 ways to make an object eligible for GC.
 
 **Nullifying the Reference Variable**
+
 
 **Reassign the Reference Variable**
 
