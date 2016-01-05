@@ -46,6 +46,70 @@ s2 = s1;
 ```
 
 **Object created inside a method**
+* Objects which are created inside a method are by default eligible to GC once that method complete execution.
+**Example-1**
+
+```
+class Test {
+   public static void main(String arg[]){
+      m1();
+      //At this point, 2 objects are eligible to GC.
+  }
+  public static void m1(){
+      Student s1 = new Student();
+      Student s2 = new Student();
+  }
+}
+```
+**Example-2**
+
+```
+class Test {
+   public static void main(String arg[]){
+      Student s = m1();
+      //At this point, 1 objects are eligible to GC. Only s2 is eligible.
+  }
+  public static Student m1(){
+      Student s1 = new Student();
+      Student s2 = new Student();
+      return s1;
+  }
+}
+* s1 student object has new reference variable s, hence is not eligible for GC.
+```
+
+**Example-3**
+
+```
+class Test {
+   public static void main(String arg[]){
+      m1();
+      //At this point, 2 objects are eligible to GC.
+  }
+  public static Student m1(){
+      Student s1 = new Student();
+      Student s2 = new Student();
+      return s1;
+  }
+}
+* Though s1 object is returned but has no reference variable , hence both object are eligible for GC.
+```
+**Example-4**
+
+```
+class Test {
+   static Student s;
+   public static void main(String arg[]){
+      m1();
+      //At this point, 1 objects are eligible to GC.
+  }
+  public static void m1(){
+      s = new Student();
+      Student s2 = new Student();
+  }
+}
+* Only Student s object is hold by static variable s, hence only s2 object is eligible for GC.
+```
 
 **Island of Isolation**
 
