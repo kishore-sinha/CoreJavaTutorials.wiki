@@ -3,7 +3,7 @@ Java MultiThread Tutorial Wiki
 # Introduction
 * Java multithreading concept is implemented by two models.
 
- 1. Green Thread
+ 1. Green Thread Model
  2. Native OS model
 
 * **Thread :**  Flow of execution
@@ -932,7 +932,33 @@ class X {
 * What is synchronized statement? [Interview people created terminology]
 The statements present in synchronized method & synchronized blocked are called synchronized statements.
 
-**Green Thread**
+**Green Thread Model**
+* The thread which is managed completely by JVM without taking underlying OS support is called Green Thread.
+* Very few operating systems like Sun Solaris provide support for Green Thread Model.
+* Anyways Green Thread Model is deprecated & not recommended to use.
+
+**Native OS Model**
+* The thread which is managed by the JVM with the help of underlying OS, is called Native OS Model.
+* All windows based operating systems provide support for Native OS Model.
+
+**How to Stop a Thread**
+* We can stop a thread execution by using stop() method of Thread Class.
+
+``public void stop()
+
+* If we call stop() method then immediately the thread will enter into Dead State.
+* Anyways stop() method is deprecated & not recommended to use.
+
+**How to Suspend & Resume of a Thread**
+* We can suspend a thread by using suspend() method of Thread Class then immediately the thread will be entered into suspended state.
+* We can resume a suspended thread by using resume() method of Thread Class then suspended thread can continue its execution.
+
+``public void suspend()
+``public void resume()
+
+* Anyways these methods are deprecated & not recommended to use.
+
+
 
 # InterThread Communication
 
