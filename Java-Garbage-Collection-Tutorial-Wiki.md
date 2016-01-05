@@ -16,7 +16,20 @@ Welcome to the Java Garbage Collection Tutorial wiki!
 * Following are the 4 ways to make an object eligible for GC.
 
 **Nullifying the Reference Variable**
+* Make the object null when no longer required is also called nullifying the object.
 
+```
+Student s1 = new Student();
+Student s2 = new Student();
+//At this point 2 objects are created but no object is eligible for GC
+//Some statements
+
+s1=null;
+//At this point one object is eligible for GC
+//Some statements
+s2 = null;
+//At this point two object is eligible for GC
+```
 
 **Reassign the Reference Variable**
 
