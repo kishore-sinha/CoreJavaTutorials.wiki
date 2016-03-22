@@ -5,6 +5,17 @@ Welcome to the OOPS Concept Tutorial Wiki!
 * After validation or authentication only, outside person can access our internal data.
 Example-1 : After providing proper username & password, we can able to access our gmail inbox information.
 Example-2 : Even though, we are valid customer of the bank, we can able to access our account information but we can not access others account information.
+* By declaring data member(variable) as `private`, we can achieve data hiding.
+
+```
+public class Account{
+   private double balance;
+   public getBalance(){
+   //validation
+   return balance;
+   }
+}
+```
 
 # Abstraction
 
