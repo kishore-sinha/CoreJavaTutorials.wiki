@@ -16,6 +16,9 @@ public class Account{
    }
 }
 ```
+* The main advantage of data hiding is security.
+
+Note : It is highly recommended to declare data member(variable) as private.
 
 # Abstraction
 
