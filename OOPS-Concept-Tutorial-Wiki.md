@@ -21,7 +21,14 @@ public class Account{
 Note : It is highly recommended to declare data member(variable) as private.
 
 # Abstraction
-* 
+* Hiding internal implementation & just expose set of services or API what we are offering, is a concept of abstraction.
+* Example : Through Bank ATM GUI screen, bank are highlighted set of services what they are offering without highlighting internal implementation.
+* Main advantages of abstraction are:
+- We can achieve security, because we are not highlighting our internal implementation.
+- Without affecting outside person, we can able to perform any type of changes in our internal system & hence enhancement will become easy.
+- It improves maintainability of the application.
+- It improves easiness to use our system.
+
 
 # Encapsulation
 
