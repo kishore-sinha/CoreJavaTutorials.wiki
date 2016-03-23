@@ -28,7 +28,7 @@ Note : It is highly recommended to declare data member(variable) as private.
 - Without affecting outside person, we can able to perform any type of changes in our internal system & hence enhancement will become easy.
 - It improves maintainability of the application.
 - It improves easiness to use our system.
-
+* By using interfaces & abstract classes, we can implement abstraction.
 
 # Encapsulation
 
