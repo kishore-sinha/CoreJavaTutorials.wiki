@@ -31,6 +31,7 @@ Note : It is highly recommended to declare data member(variable) as private.
 * By using interfaces & abstract classes, we can implement abstraction.
 
 # Encapsulation
+* 
 
 # Tightly Encapsulate Class
 
