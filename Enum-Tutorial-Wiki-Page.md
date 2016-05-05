@@ -1,4 +1,4 @@
-Welcome to the EnumTutorial wiki!
+Welcome to the **EnumTutorial** wiki!
 
 # Enum Tutorial
 * Enum introduced in `Java 1.5` version.
